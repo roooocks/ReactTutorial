@@ -1,0 +1,12 @@
+/* import를 하면 어느 컴포넌트던 다 적용이 된다. */
+/* 이런 방식을 글로벌 스타일이라고 한다. */
+/* 보통은 모든 컴포넌트가 써야하는 설정을 여기에 적용시키면 좋다. */
+/* h1 {
+  color: red;
+  text-decoration: underline;
+  font-size: 50px;
+}
+
+.title {
+  text-decoration: none;
+} */

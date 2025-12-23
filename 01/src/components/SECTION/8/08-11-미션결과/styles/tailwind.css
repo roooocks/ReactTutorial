@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/*
+  @utility class_name { ... } 방식을 강의에서는 사용한다.
+  다만 이건 잘못된 방식이라고 한다. 정확히는 @layer utilities { ... }로 사용해야 한다고...
+  그리고 애초에 단일 목적도 아니라서 전부 components로 가야한다. shadow-box처럼 단 하나의 속성으로 여러 곳에서 사용 가능하게 만들 때 utilities를 쓰는거다.
+
+  때문에 아래 방식에서 calc-btn을 컴포넌트가 끌어다 쓰고 있는데, 원래는 Calculator.tsx에서 두 클래스(calc-btn + calc-???)를 같이 써야한다.
+*/
+
+@layer components {
+  .calc-btn {
+    @apply border-2 border-[#333] cursor-pointer text-lg hover:shadow-[1px_1px_2px_#333];
+  }
+
+  .calc-input {
+    @apply bg-white col-span-4 text-right px-2.5;
+  }
+
+  .calc-clear {
+    @apply bg-[red] col-span-3;
+  }
+
+  .calc-operator {
+    @apply bg-[orange];
+  }
+
+  .calc-number {
+    @apply bg-white;
+  }
+
+  .calc-dot {
+    @apply bg-[green];
+  }
+}

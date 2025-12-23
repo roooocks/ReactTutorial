@@ -1,0 +1,39 @@
+@layer base {
+  * {
+    @apply m-0 p-0 box-border;
+  }
+
+  body {
+    @apply bg-[#1f1f1f] flex justify-center items-center h-[100vh];
+  }
+}
+
+@layer components {
+  .calBtn {
+    @apply border-2 border-solid border-[#333] cursor-pointer text-[18px] bg-[#fff];
+  }
+
+  .calBtn:hover {
+    @apply shadow-[1px_2px_2px_#333];
+  }
+
+  .calBtn[type="text"] {
+    @apply col-span-4 text-right py-0 px-[10px];
+  }
+
+  .operator {
+    @apply bg-orange-400;
+  }
+
+  .clear {
+    @apply col-span-3 bg-red-500;
+  }
+
+  .result {
+    @apply col-span-2;
+  }
+
+  .dot {
+    @apply bg-green-400;
+  }
+}

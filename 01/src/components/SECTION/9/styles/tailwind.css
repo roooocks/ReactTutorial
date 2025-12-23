@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer components {
+  .calc-btn {
+    @apply border-2 border-[#333] cursor-pointer text-lg hover:shadow-[1px_1px_2px_#333];
+  }
+
+  .calc-input {
+    @apply bg-white col-span-4 text-right px-2.5;
+  }
+
+  .calc-clear {
+    @apply bg-[red] col-span-3;
+  }
+
+  .calc-operator {
+    @apply bg-[orange];
+  }
+
+  .calc-number {
+    @apply bg-white;
+  }
+
+  .calc-dot {
+    @apply bg-[green];
+  }
+}

@@ -1,0 +1,16 @@
+/* 반드시 클래스 선택자여야 한다. */
+.title {
+  color: red;
+  text-decoration: underline;
+  font-size: 40px;
+}
+
+/* 이러면 global처럼 바뀌게 되서 좋지 않다. */
+h1 {
+  color: blue !important;
+}
+
+/*
+  styles 객체에 의지해서 다만 코드가 길어질 수 있다.
+  이 해결 방법을 classnames로 관리한다.
+*/
